@@ -47,6 +47,8 @@ Lawyer - Fight for the rights of prisoners, or get paid to keep quiet.
 
 Superintendent - Work with the Warden. Run the prison's civilian staff and finances. Dont get held hostage.
 
+Chaplain - Give the prisoners something to believe in, like a father figure... or a cult.
+
 ## **Medical Roles**
 
 Medical Director - Manage the infirmary and keep everyone alive.
