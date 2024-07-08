@@ -35,9 +35,27 @@ lmao
 
 ## **Cargo Department**
 
+Inventory Manager - Control imports and manage your department. Help prisoners - or guards - make a bar.
+
+Cargo Technician - Export the prisoners' produce and turn it into sweet, liquid cash.
 
 ## **Staff Roles**
+
 Janitor - Keep the prison clean of both dirt and blood.
+
+Lawyer - Fight for the rights of prisoners, or get paid to keep quiet.
+
+Superintendent - Work with the Warden. Run the prison's civilian staff and finances. Dont get held hostage.
+
+## **Medical Roles**
+
+Medical Director - Manage the infirmary and keep everyone alive.
+
+Infirmary Doctor - Patch up the wounded & teach the interns.
+
+Infirmary Intern - Learn the ropes whilst trying your hardest to keep everyone up.
+
+Chemist - Create medicine for the infirmary to function.
 
 ### **colour guide**
 
