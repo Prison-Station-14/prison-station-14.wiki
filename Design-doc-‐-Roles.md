@@ -25,3 +25,5 @@ Cargo Department
 
 Staff Roles
 Janitor - Keep the prison clean of both dirt and blood.
+
+![image](https://github.com/Prison-Station-14/prison-station-14/assets/153248924/d945e767-63e4-424f-8488-690665a89431)
