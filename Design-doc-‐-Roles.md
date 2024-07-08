@@ -49,6 +49,8 @@ Superintendent - Work with the Warden. Run the prison's civilian staff and finan
 
 Chaplain - Give the prisoners something to believe in, like a father figure... or a cult.
 
+Clown - Provide some comic relief for the prisoners.
+
 ## **Medical Roles**
 
 Medical Director - Manage the infirmary and keep everyone alive.
