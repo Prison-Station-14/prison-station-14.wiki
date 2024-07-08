@@ -57,6 +57,8 @@ Infirmary Intern - Learn the ropes whilst trying your hardest to keep everyone u
 
 Chemist - Create medicine for the infirmary to function.
 
+Psychologist - Give counselling to those who need it, or prescribe drugs to those who don't.
+
 ### **colour guide**
 
 ![image](https://github.com/Prison-Station-14/prison-station-14/assets/153248924/d945e767-63e4-424f-8488-690665a89431)
